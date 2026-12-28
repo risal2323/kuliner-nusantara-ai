@@ -1,4 +1,4 @@
-// ============================================================================
+﻿// ============================================================================
 // KULINER NUSANTARA AI
 // Aplikasi Flutter untuk mengenali makanan dari foto.
 //
@@ -76,11 +76,11 @@ class _HomeScreenState extends State<HomeScreen> {
   String get apiUrl {
     if (kIsWeb) {
       // Jalan di browser laptop -> server ada di laptop yang sama
-      return "http://127.0.0.1:8000/predict";
+      return "https://kuliner-nusantara-api.vercel.app/predict";
     } else {
       // Jalan di emulator Android -> 10.0.2.2 adalah alamat "laptop" dari sisi emulator
       // (CATATAN: kalau pakai HP asli, ganti dengan IP laptop kamu, misal 192.168.x.x)
-      return "http://10.0.2.2:8000/predict";
+      return "https://kuliner-nusantara-api.vercel.app/predict";
     }
   }
 
