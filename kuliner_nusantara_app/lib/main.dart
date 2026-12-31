@@ -131,7 +131,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
       // Siapkan controller (pengendali) kamera pertama dengan kualitas sedang
       CameraController controller = CameraController(
-        cameras.first,
+        cameras.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cameras.first),
         ResolutionPreset.medium,
       );
 
